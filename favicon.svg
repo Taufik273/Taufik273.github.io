@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" fill="#f2ecdd"/>
+  <rect x="5" y="5" width="54" height="54" fill="none" stroke="#a08c6d" stroke-width="2"/>
+  <rect x="9" y="9" width="46" height="46" fill="none" stroke="#c9ba9e" stroke-width="1"/>
+  <text x="32" y="41" font-family="Georgia, 'Times New Roman', serif" font-size="24" font-weight="bold" fill="#33291d" text-anchor="middle">AT</text>
+</svg>
